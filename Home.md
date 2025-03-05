@@ -1,21 +1,24 @@
-Pythio: Game Design Document
-1. Introduction
+# Pythio: Game Design Document
+
+# 1. Introduction
+
 Pythio is a web-based strategy and resource management game where players take on the role of a healer, tasked with keeping a group of adventurers (targets) alive through increasingly challenging combat rounds. Players manage a limited mana pool, cast healing spells, and adapt to dynamic damage patterns to survive as many rounds as possible. A competitive leaderboard tracks the highest round achieved, fostering replayability and skill mastery.
-•	Genre: Strategy / Resource Management / Simulation 
-•	Platform: Web-based (HTML, CSS, JavaScript), hosted at https://marz.gg/games/pythio/ 
-•	Target Audience: Casual gamers, strategy enthusiasts, and players who enjoy competitive, skill-based challenges with a focus on resource management and quick decision-making. 
-•	Core Concept: Players act as a healer, using a mana pool and diverse spells to sustain adventurers through timed rounds. The primary goal is to prevent any target’s death, with success measured by rounds completed and leaderboard ranking.
+
+* Genre: Strategy / Resource Management / Simulation 
+* Platform: Web-based (HTML, CSS, JavaScript), hosted at https://marz.gg/games/pythio/ 
+* Target Audience: Casual gamers, strategy enthusiasts, and players who enjoy competitive, skill-based challenges with a focus on resource management and quick decision-making. 
+* Core Concept: Players act as a healer, using a mana pool and diverse spells to sustain adventurers through timed rounds. The primary goal is to prevent any target’s death, with success measured by rounds completed and leaderboard ranking.
 ________________________________________
-2. Gameplay Mechanics
+# 2. Gameplay Mechanics
 Gameplay revolves around resource management (mana), spell timing, and strategic adaptation to keep multiple targets alive.
-2.1 Rounds
-•	Structure: 
-o	Round 1: 10 seconds. 
-o	Round 2: 20 seconds. 
-o	Round 3: 20 seconds. 
-o	Rounds 4+: Scale up to 30 seconds, with difficulty increasing via targets, damage, and modifiers.
-•	Completion: Rounds end when the timer hits zero. Success advances players; failure ends the game.
-2.2 Targets
+## 2.1 Rounds
+### Structure: 
+* Round 1: 10 seconds. 
+* Round 2: 20 seconds. 
+* Round 3: 20 seconds. 
+* Rounds 4+: Scale up to 30 seconds, with difficulty increasing via targets, damage, and modifiers.
+* Completion: Rounds end when the timer hits zero. Success advances players; failure ends the game.
+## 2.2 Targets
 •	Management: Players heal adventurers, with numbers and health varying: 
 o	Round 1: 1 target (60/100 HP). 
 o	Round 2: 2 targets (80/100 HP each). 
