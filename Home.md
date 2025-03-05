@@ -1,5 +1,4 @@
-# Pythio: Game Design Document
-
+Pythio: Game Design Document
 1. Introduction
 Pythio is a web-based strategy and resource management game where players take on the role of a healer, tasked with keeping a group of adventurers (targets) alive through increasingly challenging combat rounds. Players manage a limited mana pool, cast healing spells, and adapt to dynamic damage patterns to survive as many rounds as possible. A competitive leaderboard tracks the highest round achieved, fostering replayability and skill mastery.
 •	Genre: Strategy / Resource Management / Simulation 
