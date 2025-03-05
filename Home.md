@@ -26,7 +26,7 @@ o	Round 3: 3 targets (90/100 HP each).
 o	Round 4: 4 targets (95/100 HP each). 
 o	Round 5: 3 targets (30/100, 50/100 HP). 
 o	Rounds 6+: 3–7 targets, procedurally generated, with starting health decreasing (min 30 HP).
-•	Damage Patterns: 
+* Damage Patterns: 
 o	Steady: 0.5–2 HP/s, scaling with rounds. 
 o	Burst: 5–25 HP every 3–10 seconds, with 1–2 second visual warnings (e.g., red flash). 
 o	Roles: Tanks take heavier bursts; DPS take lighter, steady damage.
